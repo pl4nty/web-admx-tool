@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <policyDefinitions revision="1.0" schemaVersion="1.0" xmlns="http://www.microsoft.com/GroupPolicy/PolicyDefinitions">
-  <!--microsoft_edge version: 160.0.4416.0-->
+  <!--microsoft_edge version: 160.0.4435.0-->
   <policyNamespaces>
     <target namespace="Microsoft.Policies.Edge" prefix="microsoft_edge"/>
     <using namespace="Microsoft.Policies.Windows" prefix="windows"/>
@@ -2547,6 +2547,29 @@
         <decimal value="0"/>
       </disabledValue>
     </policy>
+    <policy class="Both" displayName="$(string.BatterySaverModeAvailability)" explainText="$(string.BatterySaverModeAvailability_Explain)" key="Software\Policies\Microsoft\Edge" name="BatterySaverModeAvailability" presentation="$(presentation.BatterySaverModeAvailability)">
+      <parentCategory ref="Performance"/>
+      <supportedOn ref="SUPPORTED_WIN7_V160"/>
+      <elements>
+        <enum id="BatterySaverModeAvailability" valueName="BatterySaverModeAvailability">
+          <item displayName="$(string.BatterySaverModeAvailability_Disabled)">
+            <value>
+              <decimal value="0"/>
+            </value>
+          </item>
+          <item displayName="$(string.BatterySaverModeAvailability_EnabledBelowThreshold)">
+            <value>
+              <decimal value="1"/>
+            </value>
+          </item>
+          <item displayName="$(string.BatterySaverModeAvailability_EnabledOnBattery)">
+            <value>
+              <decimal value="2"/>
+            </value>
+          </item>
+        </enum>
+      </elements>
+    </policy>
     <policy class="Both" displayName="$(string.EfficiencyMode)" explainText="$(string.EfficiencyMode_Explain)" key="Software\Policies\Microsoft\Edge" name="EfficiencyMode" presentation="$(presentation.EfficiencyMode)">
       <parentCategory ref="Performance"/>
       <supportedOn ref="SUPPORTED_WIN7_V96"/>
@@ -2654,6 +2677,29 @@
       <disabledValue>
         <decimal value="0"/>
       </disabledValue>
+    </policy>
+    <policy class="Both" displayName="$(string.BatterySaverModeAvailability)" explainText="$(string.BatterySaverModeAvailability_Explain)" key="Software\Policies\Microsoft\Edge\Recommended" name="BatterySaverModeAvailability_recommended" presentation="$(presentation.BatterySaverModeAvailability)">
+      <parentCategory ref="Performance_recommended"/>
+      <supportedOn ref="SUPPORTED_WIN7_V160"/>
+      <elements>
+        <enum id="BatterySaverModeAvailability" valueName="BatterySaverModeAvailability">
+          <item displayName="$(string.BatterySaverModeAvailability_Disabled)">
+            <value>
+              <decimal value="0"/>
+            </value>
+          </item>
+          <item displayName="$(string.BatterySaverModeAvailability_EnabledBelowThreshold)">
+            <value>
+              <decimal value="1"/>
+            </value>
+          </item>
+          <item displayName="$(string.BatterySaverModeAvailability_EnabledOnBattery)">
+            <value>
+              <decimal value="2"/>
+            </value>
+          </item>
+        </enum>
+      </elements>
     </policy>
     <policy class="Both" displayName="$(string.EfficiencyMode)" explainText="$(string.EfficiencyMode_Explain)" key="Software\Policies\Microsoft\Edge\Recommended" name="EfficiencyMode_recommended" presentation="$(presentation.EfficiencyMode)">
       <parentCategory ref="Performance_recommended"/>
@@ -3230,6 +3276,11 @@
           <item displayName="$(string.RelaunchNotification_Required)">
             <value>
               <decimal value="2"/>
+            </value>
+          </item>
+          <item displayName="$(string.RelaunchNotification_Smart)">
+            <value>
+              <decimal value="5"/>
             </value>
           </item>
         </enum>
