@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <policyDefinitions revision="1.0" schemaVersion="1.0" xmlns="http://www.microsoft.com/GroupPolicy/PolicyDefinitions">
-  <!--microsoft_edge version: 160.0.4435.0-->
+  <!--microsoft_edge version: 160.0.4443.8-->
   <policyNamespaces>
     <target namespace="Microsoft.Policies.Edge" prefix="microsoft_edge"/>
     <using namespace="Microsoft.Policies.Windows" prefix="windows"/>
@@ -85,7 +85,6 @@
       <definition displayName="$(string.SUPPORTED_WIN7_V152)" name="SUPPORTED_WIN7_V152"/>
       <definition displayName="$(string.SUPPORTED_WIN7_V153)" name="SUPPORTED_WIN7_V153"/>
       <definition displayName="$(string.SUPPORTED_WIN7_V154)" name="SUPPORTED_WIN7_V154"/>
-      <definition displayName="$(string.SUPPORTED_WIN7_V156)" name="SUPPORTED_WIN7_V156"/>
       <definition displayName="$(string.SUPPORTED_WIN7_V157)" name="SUPPORTED_WIN7_V157"/>
       <definition displayName="$(string.SUPPORTED_WIN7_V158)" name="SUPPORTED_WIN7_V158"/>
       <definition displayName="$(string.SUPPORTED_WIN7_V159)" name="SUPPORTED_WIN7_V159"/>
@@ -3302,7 +3301,7 @@
     </policy>
     <policy class="Both" displayName="$(string.RemixAvailability)" explainText="$(string.RemixAvailability_Explain)" key="Software\Policies\Microsoft\Edge" name="RemixAvailability" presentation="$(presentation.RemixAvailability)">
       <parentCategory ref="Remix"/>
-      <supportedOn ref="SUPPORTED_WIN7_V156"/>
+      <supportedOn ref="SUPPORTED_WIN7_V158"/>
       <elements>
         <enum id="RemixAvailability" valueName="RemixAvailability">
           <item displayName="$(string.RemixAvailability_Disabled)">
@@ -5149,6 +5148,16 @@
     <policy class="Both" displayName="$(string.CommandLineFlagSecurityWarningsEnabled)" explainText="$(string.CommandLineFlagSecurityWarningsEnabled_Explain)" key="Software\Policies\Microsoft\Edge" name="CommandLineFlagSecurityWarningsEnabled" presentation="$(presentation.CommandLineFlagSecurityWarningsEnabled)" valueName="CommandLineFlagSecurityWarningsEnabled">
       <parentCategory ref="microsoft_edge"/>
       <supportedOn ref="SUPPORTED_WIN7_V78"/>
+      <enabledValue>
+        <decimal value="1"/>
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0"/>
+      </disabledValue>
+    </policy>
+    <policy class="Both" displayName="$(string.CommercialCopilotContextMenuEnabled)" explainText="$(string.CommercialCopilotContextMenuEnabled_Explain)" key="Software\Policies\Microsoft\Edge" name="CommercialCopilotContextMenuEnabled" presentation="$(presentation.CommercialCopilotContextMenuEnabled)" valueName="CommercialCopilotContextMenuEnabled">
+      <parentCategory ref="microsoft_edge"/>
+      <supportedOn ref="SUPPORTED_WIN7_V159"/>
       <enabledValue>
         <decimal value="1"/>
       </enabledValue>
