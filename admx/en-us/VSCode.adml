@@ -29,6 +29,7 @@
 			<string id="Supported_1_143">Visual Studio Code &gt;= 1.143</string>
 			<string id="Supported_1_144">Visual Studio Code &gt;= 1.144</string>
 			<string id="Supported_1_145">Visual Studio Code &gt;= 1.145</string>
+			<string id="Supported_1_150">Visual Studio Code &gt;= 1.150</string>
 			<string id="Supported_1_67">Visual Studio Code &gt;= 1.67</string>
 			<string id="Supported_1_96">Visual Studio Code &gt;= 1.96</string>
 			<string id="Supported_1_99">Visual Studio Code &gt;= 1.99</string>
@@ -88,7 +89,7 @@ Changes may not take full effect until VS Code is restarted.</string>
 			<string id="ChatExtraMarketplaces">ChatExtraMarketplaces</string>
 			<string id="ChatExtraMarketplaces_chat_plugins_extraMarketplaces_policy">Additional plugin marketplaces to query. Keys are marketplace names; values are GitHub shorthand (`owner/repo[#ref]`) or Git URIs (`{url}[#ref]`), optionally with an enterprise-managed auto-update override.</string>
 			<string id="ChatHooks">ChatHooks</string>
-			<string id="ChatHooks_chat_useHooks_description">Controls whether chat hooks are executed at strategic points during an agent's workflow. The Local agent harness loads hooks from the files configured in `#chat.hookFilesLocations#`. In Copilot sessions, turning this off stops repository hooks and hooks in custom agents from the next message, while hooks in `~/.copilot` and in plugins still run. Copilot sessions use this setting from user settings or policy, not from workspace settings.</string>
+			<string id="ChatHooks_chat_useHooks_description">Controls whether chat hooks are executed at strategic points during an agent's workflow. The Local agent harness loads hooks from the files configured in `#chat.hookFilesLocations#`. In Copilot sessions, turning this off stops repository hooks, user hooks in `~/.copilot`, plugin hooks and hooks in custom agents from the next message. Hooks set by your organization's policy, and hooks of plugins it requires, still run. Copilot sessions use this setting from user settings or policy, not from workspace settings.</string>
 			<string id="ChatMCP">ChatMCP</string>
 			<string id="ChatMCP_chat_mcp_access">Controls access to installed Model Context Protocol servers.</string>
 			<string id="ChatMCP_chat_mcp_access_none">No access to MCP servers.</string>
@@ -96,6 +97,8 @@ Changes may not take full effect until VS Code is restarted.</string>
 			<string id="ChatMCP_chat_mcp_access_any">Allow access to any installed MCP server.</string>
 			<string id="ChatPluginsEnabled">ChatPluginsEnabled</string>
 			<string id="ChatPluginsEnabled_chat_plugins_enabled">Enable agent plugin integration in chat.</string>
+			<string id="ChatSessionsDecisionModels">ChatSessionsDecisionModels</string>
+			<string id="ChatSessionsDecisionModels_sessions_list_decisionModels_policy">Controls whether the sessions list may ask Copilot decision models about sessions in the background: whether a finished session needs the user (`sessions.list.needsYou.enabled`) and which of the user's Inbox priorities a session matches (`sessions.list.inboxPriorities.enabled`). Asking sends session titles, the agents' last messages and the user's priorities to a decision model with the user's Copilot account.</string>
 			<string id="ChatStrictPluginOnlyCustomization">ChatStrictPluginOnlyCustomization</string>
 			<string id="ChatStrictPluginOnlyCustomization_chat_customizations_strictPluginOnlyCustomization_policy">Blocks standalone user and workspace skills, agents, hooks, instructions, and MCP servers while keeping eligible plugin customizations available. When delivered through Copilot managed settings, also blocks executable Copilot extensions from user, workspace, and session directories.</string>
 			<string id="ChatTemporaryDefaultToLocalHarness">ChatTemporaryDefaultToLocalHarness</string>
@@ -225,6 +228,7 @@ Note: This setting only controls tool approval and does not prevent the agent fr
 			<presentation id="ChatHooks"><checkBox refId="ChatHooks">ChatHooks</checkBox></presentation>
 			<presentation id="ChatMCP"><dropdownList refId="ChatMCP" /></presentation>
 			<presentation id="ChatPluginsEnabled"><checkBox refId="ChatPluginsEnabled">ChatPluginsEnabled</checkBox></presentation>
+			<presentation id="ChatSessionsDecisionModels"><checkBox refId="ChatSessionsDecisionModels">ChatSessionsDecisionModels</checkBox></presentation>
 			<presentation id="ChatStrictPluginOnlyCustomization"><checkBox refId="ChatStrictPluginOnlyCustomization">ChatStrictPluginOnlyCustomization</checkBox></presentation>
 			<presentation id="ChatTemporaryDefaultToLocalHarness"><checkBox refId="ChatTemporaryDefaultToLocalHarness">ChatTemporaryDefaultToLocalHarness</checkBox></presentation>
 			<presentation id="ChatToolsAutoApprove"><checkBox refId="ChatToolsAutoApprove">ChatToolsAutoApprove</checkBox></presentation>

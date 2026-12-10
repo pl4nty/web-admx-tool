@@ -30,6 +30,7 @@
 			<definition name="Supported_1_143" displayName="$(string.Supported_1_143)" />
 			<definition name="Supported_1_144" displayName="$(string.Supported_1_144)" />
 			<definition name="Supported_1_145" displayName="$(string.Supported_1_145)" />
+			<definition name="Supported_1_150" displayName="$(string.Supported_1_150)" />
 			<definition name="Supported_1_67" displayName="$(string.Supported_1_67)" />
 			<definition name="Supported_1_96" displayName="$(string.Supported_1_96)" />
 			<definition name="Supported_1_99" displayName="$(string.Supported_1_99)" />
@@ -249,6 +250,15 @@
 			<supportedOn ref="Supported_1_116" />
 			<elements>
 		<boolean id="ChatPluginsEnabled" valueName="ChatPluginsEnabled">
+			<trueValue><decimal value="1" /></trueValue><falseValue><decimal value="0" /></falseValue>
+		</boolean>
+			</elements>
+		</policy>
+		<policy name="ChatSessionsDecisionModels" class="Both" displayName="$(string.ChatSessionsDecisionModels)" explainText="$(string.ChatSessionsDecisionModels_sessions_list_decisionModels_policy)" key="Software\Policies\Microsoft\VSCode" presentation="$(presentation.ChatSessionsDecisionModels)">
+			<parentCategory ref="interactiveSessionConfigurationTitle" />
+			<supportedOn ref="Supported_1_150" />
+			<elements>
+		<boolean id="ChatSessionsDecisionModels" valueName="ChatSessionsDecisionModels">
 			<trueValue><decimal value="1" /></trueValue><falseValue><decimal value="0" /></falseValue>
 		</boolean>
 			</elements>

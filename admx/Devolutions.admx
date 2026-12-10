@@ -25,6 +25,34 @@
   </categories>
   <policies>
       <policy 
+		name="POL_RDM_ALLOWALWAYSAVAILABLEOFFLINEVAULTS"
+		class="Both" 
+		displayName="$(string.POL_RDM_ALLOWALWAYSAVAILABLEOFFLINEVAULTS)"
+		explainText="$(string.POL_RDM_ALLOWALWAYSAVAILABLEOFFLINEVAULTS_HELP)"
+		presentation="$(presentation.INPUT_DEC_ALLOWALWAYSAVAILABLEOFFLINEVAULTS)" 
+		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager" 
+		valueName="AllowAlwaysAvailableOfflineVaults">
+      <parentCategory ref="CAT_RDM_SECURITY" />
+      <supportedOn ref="SUPPORTED_WindowsVista" />
+	<elements>
+        	<decimal id="INPUT_DEC_ALLOWALWAYSAVAILABLEOFFLINEVAULTS" valueName="AllowAlwaysAvailableOfflineVaults" maxValue="2" />
+	</elements>
+    </policy>
+    <policy 
+		name="POL_RDM_ALLOWDESKTOPEXTENSIONINSTALL"
+		class="Both" 
+		displayName="$(string.POL_RDM_ALLOWDESKTOPEXTENSIONINSTALL)"
+		explainText="$(string.POL_RDM_ALLOWDESKTOPEXTENSIONINSTALL_HELP)"
+		presentation="$(presentation.INPUT_DEC_ALLOWDESKTOPEXTENSIONINSTALL)" 
+		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager" 
+		valueName="AllowDesktopExtensionInstall">
+      <parentCategory ref="CAT_RDM_SECURITY" />
+      <supportedOn ref="SUPPORTED_WindowsVista" />
+	<elements>
+        	<decimal id="INPUT_DEC_ALLOWDESKTOPEXTENSIONINSTALL" valueName="AllowDesktopExtensionInstall" maxValue="2" />
+	</elements>
+    </policy>
+    <policy 
 		name="POL_RDM_ALLOWSYNCALLVAULTSBACKGROUND"
 		class="Both" 
 		displayName="$(string.POL_RDM_ALLOWSYNCALLVAULTSBACKGROUND)"
@@ -495,6 +523,19 @@
 	</elements>
     </policy>
     <policy 
+		name="POL_RDM_DIAGRAMSHAPELIBRARYMIRROR"
+		class="Both" 
+		displayName="$(string.POL_RDM_DIAGRAMSHAPELIBRARYMIRROR)"
+		explainText="$(string.POL_RDM_DIAGRAMSHAPELIBRARYMIRROR_HELP)"
+		presentation="$(presentation.INPUT_DEC_DIAGRAMSHAPELIBRARYMIRROR)" 
+		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager">
+      <parentCategory ref="CAT_RDM_GENERAL" />
+      <supportedOn ref="SUPPORTED_WindowsVista" />
+	<elements>
+        	<text id="INPUT_DEC_DIAGRAMSHAPELIBRARYMIRROR" valueName="DiagramShapeLibraryMirror"/>
+	</elements>
+    </policy>
+    <policy 
 		name="POL_RDM_DISABLEABOUT"
 		class="Both"
 		displayName="$(string.POL_RDM_DISABLEABOUT)"
@@ -693,6 +734,22 @@
 		explainText="$(string.POL_RDM_DISABLEDEVOLUTIONSSENDTOOL_HELP)"
 		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager"
 		valueName="DisableDevolutionsSendTool">
+      <parentCategory ref="CAT_RDM_GENERAL" />
+      <supportedOn ref="SUPPORTED_WindowsVista" />
+		<enabledValue>
+			<decimal value="1" />
+		</enabledValue>
+		<disabledValue>
+        <decimal value="0" />
+		</disabledValue>
+    </policy>
+    <policy 
+		name="POL_RDM_DISABLEDIAGRAMSHAPELIBRARYDOWNLOAD"
+		class="Both"
+		displayName="$(string.POL_RDM_DISABLEDIAGRAMSHAPELIBRARYDOWNLOAD)"
+		explainText="$(string.POL_RDM_DISABLEDIAGRAMSHAPELIBRARYDOWNLOAD_HELP)"
+		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager"
+		valueName="DisableDiagramShapeLibraryDownload">
       <parentCategory ref="CAT_RDM_GENERAL" />
       <supportedOn ref="SUPPORTED_WindowsVista" />
 		<enabledValue>
@@ -1391,22 +1448,6 @@
 		</disabledValue>
     </policy>
     <policy 
-		name="POL_RDM_DISABLETOPPANE"
-		class="Both"
-		displayName="$(string.POL_RDM_DISABLETOPPANE)"
-		explainText="$(string.POL_RDM_DISABLETOPPANE_HELP)"
-		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager"
-		valueName="DisableTopPane">
-      <parentCategory ref="CAT_RDM_UI" />
-      <supportedOn ref="SUPPORTED_WindowsVista" />
-		<enabledValue>
-			<decimal value="1" />
-		</enabledValue>
-		<disabledValue>
-        <decimal value="0" />
-		</disabledValue>
-    </policy>
-    <policy 
 		name="POL_RDM_DISABLETOOLSADDONMANAGER"
 		class="Both"
 		displayName="$(string.POL_RDM_DISABLETOOLSADDONMANAGER)"
@@ -1535,12 +1576,44 @@
 		</disabledValue>
     </policy>
     <policy 
+		name="POL_RDM_DISABLETOPPANE"
+		class="Both"
+		displayName="$(string.POL_RDM_DISABLETOPPANE)"
+		explainText="$(string.POL_RDM_DISABLETOPPANE_HELP)"
+		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager"
+		valueName="DisableTopPane">
+      <parentCategory ref="CAT_RDM_UI" />
+      <supportedOn ref="SUPPORTED_WindowsVista" />
+		<enabledValue>
+			<decimal value="1" />
+		</enabledValue>
+		<disabledValue>
+        <decimal value="0" />
+		</disabledValue>
+    </policy>
+    <policy 
 		name="POL_RDM_DISABLEUPDATE"
 		class="Both"
 		displayName="$(string.POL_RDM_DISABLEUPDATE)"
 		explainText="$(string.POL_RDM_DISABLEUPDATE_HELP)"
 		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager"
 		valueName="DisableUpdate">
+      <parentCategory ref="CAT_RDM_GENERAL" />
+      <supportedOn ref="SUPPORTED_WindowsVista" />
+		<enabledValue>
+			<decimal value="1" />
+		</enabledValue>
+		<disabledValue>
+        <decimal value="0" />
+		</disabledValue>
+    </policy>
+    <policy 
+		name="POL_RDM_DISABLEUSAGESTATISTICS"
+		class="Both"
+		displayName="$(string.POL_RDM_DISABLEUSAGESTATISTICS)"
+		explainText="$(string.POL_RDM_DISABLEUSAGESTATISTICS_HELP)"
+		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager"
+		valueName="DisableUsageStatistics">
       <parentCategory ref="CAT_RDM_GENERAL" />
       <supportedOn ref="SUPPORTED_WindowsVista" />
 		<enabledValue>
@@ -2342,6 +2415,34 @@
       <supportedOn ref="SUPPORTED_WindowsVista" />
 	<elements>
         	<decimal id="INPUT_DEC_RDPLOGOFFWHENDISCONNECTING" valueName="RDPLogOffWhenDisconnecting" maxValue="20000" />
+	</elements>
+    </policy>
+    <policy 
+		name="POL_RDM_RESTRICTEDACTIONDISPLAY"
+		class="Both" 
+		displayName="$(string.POL_RDM_RESTRICTEDACTIONDISPLAY)"
+		explainText="$(string.POL_RDM_RESTRICTEDACTIONDISPLAY_HELP)"
+		presentation="$(presentation.INPUT_DEC_RESTRICTEDACTIONDISPLAY)" 
+		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager" 
+		valueName="RestrictedActionDisplay">
+      <parentCategory ref="CAT_RDM_UI" />
+      <supportedOn ref="SUPPORTED_WindowsVista" />
+	<elements>
+        	<decimal id="INPUT_DEC_RESTRICTEDACTIONDISPLAY" valueName="RestrictedActionDisplay" maxValue="2" />
+	</elements>
+    </policy>
+    <policy 
+		name="POL_RDM_RESTRICTEDSETTINGDISPLAY"
+		class="Both" 
+		displayName="$(string.POL_RDM_RESTRICTEDSETTINGDISPLAY)"
+		explainText="$(string.POL_RDM_RESTRICTEDSETTINGDISPLAY_HELP)"
+		presentation="$(presentation.INPUT_DEC_RESTRICTEDSETTINGDISPLAY)" 
+		key="SOFTWARE\Policies\Devolutions\RemoteDesktopManager" 
+		valueName="RestrictedSettingDisplay">
+      <parentCategory ref="CAT_RDM_UI" />
+      <supportedOn ref="SUPPORTED_WindowsVista" />
+	<elements>
+        	<decimal id="INPUT_DEC_RESTRICTEDSETTINGDISPLAY" valueName="RestrictedSettingDisplay" maxValue="2" />
 	</elements>
     </policy>
     <policy 

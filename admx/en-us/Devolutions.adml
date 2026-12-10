@@ -11,6 +11,10 @@
       <string id="CAT_RDM_SECURITY">Security</string>
       <string id="CAT_RDM_SESSIONS">Sessions</string>      
 	  <string id="CAT_RDM_UI">User Interface</string>
+      <string id="POL_RDM_ALLOWALWAYSAVAILABLEOFFLINEVAULTS">Allow always available offline vaults</string>
+	  <string id="POL_RDM_ALLOWALWAYSAVAILABLEOFFLINEVAULTS_HELP">Allow vaults that an administrator marked as always available offline to be kept in the offline cache of this computer, even when sync all vaults is not allowed. Set to Not allowed on computers that must not cache vaults on their own, such as kiosks or metered connections.</string>
+      <string id="POL_RDM_ALLOWDESKTOPEXTENSIONINSTALL">Allow Desktop Extension installation</string>
+	  <string id="POL_RDM_ALLOWDESKTOPEXTENSIONINSTALL_HELP">Allow Remote Desktop Manager to install and update the Devolutions Desktop Extension</string>
       <string id="POL_RDM_ALLOWSYNCALLVAULTSBACKGROUND">Allow sync all vaults (background)</string>
 	  <string id="POL_RDM_ALLOWSYNCALLVAULTSBACKGROUND_HELP">Allow sync all vaults in background</string>
       <string id="POL_RDM_ALWAYSPROMPTFORPASSPHRASE">Always prompt for passphrase</string>
@@ -73,6 +77,8 @@
 	  <string id="POL_RDM_DEFAULTNAVIGATIONPANETAB_HELP">Select the default tab for navigation pane on application launch</string>
       <string id="POL_RDM_DEFAULTPOWERSHELLVERSION">Default PowerShell version</string>
 	  <string id="POL_RDM_DEFAULTPOWERSHELLVERSION_HELP">Select the default PowerShell version used</string>
+      <string id="POL_RDM_DIAGRAMSHAPELIBRARYMIRROR">Diagram shape library mirror</string>
+	  <string id="POL_RDM_DIAGRAMSHAPELIBRARYMIRROR_HELP">Download diagram shape libraries from this address instead of draw.io's repository on GitHub</string>
       <string id="POL_RDM_DISABLEABOUT">Disable about</string>
 	  <string id="POL_RDM_DISABLEABOUT_HELP">Disable the about menu</string>
       <string id="POL_RDM_DISABLEADDON">Disable add-on (deprecated)</string>
@@ -99,6 +105,8 @@
 	  <string id="POL_RDM_DISABLECYBERARKPASSWORDRETRIEVAL_HELP">Disable retrieval of passwords from CyberArk accounts</string>
       <string id="POL_RDM_DISABLEDEVOLUTIONSSENDTOOL">Hide Devolutions Send tool</string>
 	  <string id="POL_RDM_DISABLEDEVOLUTIONSSENDTOOL_HELP">Hide Devolutions Send feature in the Main Ribbon Tools section.</string>
+      <string id="POL_RDM_DISABLEDIAGRAMSHAPELIBRARYDOWNLOAD">Disable diagram shape library download</string>
+	  <string id="POL_RDM_DISABLEDIAGRAMSHAPELIBRARYDOWNLOAD_HELP">Prevent downloading draw.io shape libraries for diagram documents; importing them from a folder or a zip stays possible</string>
       <string id="POL_RDM_DISABLEDRAGANDDROP">Disable drag and drop</string>
 	  <string id="POL_RDM_DISABLEDRAGANDDROP_HELP">Disable drag and drop in the connection list</string>
       <string id="POL_RDM_DISABLEEXECUTESCRIPTSVIATERMINAL">Disable execute scripts via terminal</string>
@@ -185,10 +193,8 @@
 	  <string id="POL_RDM_DISABLESESSIONRECORDING_HELP">Disable the session recording feature</string>
       <string id="POL_RDM_DISABLESMARTCARDKERBCERTIFICATELOGON">Disable Kerberos certificate logon for smart cards</string>
 	  <string id="POL_RDM_DISABLESMARTCARDKERBCERTIFICATELOGON_HELP">Stop requesting a Kerberos certificate logon for smart card certificate + PIN RDP sessions. It is requested by default; enable this policy to fall back to the standard Windows credential path.</string>
-      <string id="POL_RDM_DISABLETOPPANE">Disable top pane</string>
-	  <string id="POL_RDM_DISABLETOPPANE_HELP">Hide the ribbon, menu, toolbar, and quick action toolbar.</string>
-      <string id="POL_RDM_DISABLETOOLSADDONMANAGER">Disable tools add-on manager</string>
-	  <string id="POL_RDM_DISABLETOOLSADDONMANAGER_HELP">Disable the add-on manager in the tools menu</string>
+      <string id="POL_RDM_DISABLETOOLSADDONMANAGER">Disable tools add-on manager (deprecated)</string>
+	  <string id="POL_RDM_DISABLETOOLSADDONMANAGER_HELP">Disable the add-on manager in the tools menu. Deprecated, use DisableAddOnManager instead</string>
       <string id="POL_RDM_DISABLETOOLSCHOCOLATEYCONSOLE">Disable tools Chocolatey console</string>
 	  <string id="POL_RDM_DISABLETOOLSCHOCOLATEYCONSOLE_HELP">Disable the Chocolatey console in the tools menu</string>
       <string id="POL_RDM_DISABLETOOLSEXTENSIONMANAGER">Disable tools extension manager</string>
@@ -203,8 +209,12 @@
 	  <string id="POL_RDM_DISABLETOOLSPOWERSHELLRDMCMDLET_HELP">Disable the PowerShell RDM cmdlet in the tools menu</string>
       <string id="POL_RDM_DISABLETOOLSWINGETCONSOLE">Disable tools Winget console</string>
 	  <string id="POL_RDM_DISABLETOOLSWINGETCONSOLE_HELP">Disable the Winget console in the tools menu</string>
+      <string id="POL_RDM_DISABLETOPPANE">Disable top pane</string>
+	  <string id="POL_RDM_DISABLETOPPANE_HELP">Hide the ribbon, menu, toolbar, and quick action toolbar.</string>
       <string id="POL_RDM_DISABLEUPDATE">Disable update</string>
 	  <string id="POL_RDM_DISABLEUPDATE_HELP">Disable the application's update menus</string>
+      <string id="POL_RDM_DISABLEUSAGESTATISTICS">Disable usage statistics</string>
+	  <string id="POL_RDM_DISABLEUSAGESTATISTICS_HELP">Disable the local recording of the user's activity statistics (My activity)</string>
       <string id="POL_RDM_DISABLEUSERVAULTEXPORT">Disable user vault export</string>
 	  <string id="POL_RDM_DISABLEUSERVAULTEXPORT_HELP">Disable user vault export</string>
       <string id="POL_RDM_DISABLEWEBSITECREDENTIALAUTOFILLAFTERDELAY">Disable website credential auto-fill after delay</string>
@@ -307,6 +317,10 @@
 	  <string id="POL_RDM_QUICKCONNECTCONFIRMATIONPROMPTHANDLING_HELP">Disable the quick connect confirmation window and always close connection</string>
       <string id="POL_RDM_RDPLOGOFFWHENDISCONNECTING">RDP logoff when disconnecting</string>
 	  <string id="POL_RDM_RDPLOGOFFWHENDISCONNECTING_HELP">Controls whether RDP sessions automatically log off the current user when disconnecting</string>
+      <string id="POL_RDM_RESTRICTEDACTIONDISPLAY">Restricted action display</string>
+	  <string id="POL_RDM_RESTRICTEDACTIONDISPLAY_HELP">Controls how menus, ribbons, toolbars and other surfaces present an action that a policy disables</string>
+      <string id="POL_RDM_RESTRICTEDSETTINGDISPLAY">Restricted setting display</string>
+	  <string id="POL_RDM_RESTRICTEDSETTINGDISPLAY_HELP">Controls how the settings pages present a setting that a policy enforces</string>
       <string id="POL_RDM_RESTRICTTODVLSDATASOURCE">Restrict to Devolutions Server workspace</string>
 	  <string id="POL_RDM_RESTRICTTODVLSDATASOURCE_HELP">Restricts the creation of a workspace to the Devolutions Server type</string>
       <string id="POL_RDM_RESTRICTTOHUBBUSINESSDATASOURCE">Restrict to Devolutions Cloud workspace</string>
@@ -320,6 +334,18 @@
       <string id="SUPPORTED_WindowsVista">At least Microsoft Windows Vista</string>
     </stringTable>
     <presentationTable>
+	<presentation id="INPUT_DEC_ALLOWALWAYSAVAILABLEOFFLINEVAULTS">
+              <decimalTextBox refId="INPUT_DEC_ALLOWALWAYSAVAILABLEOFFLINEVAULTS" defaultValue="0" spinStep="1">
+ 0 = Not configured
+ 1 = Allowed
+ 2 = Not allowed</decimalTextBox>
+            </presentation>
+	<presentation id="INPUT_DEC_ALLOWDESKTOPEXTENSIONINSTALL">
+              <decimalTextBox refId="INPUT_DEC_ALLOWDESKTOPEXTENSIONINSTALL" defaultValue="0" spinStep="1">
+ 0 = Not configured
+ 1 = Allowed
+ 2 = Not allowed</decimalTextBox>
+            </presentation>
 	<presentation id="INPUT_DEC_ALLOWSYNCALLVAULTSBACKGROUND">
               <decimalTextBox refId="INPUT_DEC_ALLOWSYNCALLVAULTSBACKGROUND" defaultValue="0" spinStep="1">
  0 = Not configured
@@ -395,6 +421,11 @@
  3 = Windows PowerShell (5.1)  
  4 = PowerShell 7</decimalTextBox>
             </presentation>
+	<presentation id="INPUT_DEC_DIAGRAMSHAPELIBRARYMIRROR">
+         <textBox refId="INPUT_DEC_DIAGRAMSHAPELIBRARYMIRROR">
+			<label>Address template, with {commit} and {path} where the draw.io commit and the library file go:</label>
+         </textBox>
+    </presentation>
 	<presentation id="INPUT_DEC_ENFORCEAUTOUPDATEFREQUENCY">
               <decimalTextBox refId="INPUT_DEC_ENFORCEAUTOUPDATEFREQUENCY" defaultValue="0" spinStep="1">
  0 = Not configured
@@ -451,6 +482,18 @@
               <decimalTextBox refId="INPUT_DEC_RDPLOGOFFWHENDISCONNECTING" defaultValue="0" spinStep="1">0 = Disabled (no changes) 
  1 = Enforce logging off user when disconnecting 
  2 = Prevent logging off users when disconnecting</decimalTextBox>
+            </presentation>
+	<presentation id="INPUT_DEC_RESTRICTEDACTIONDISPLAY">
+              <decimalTextBox refId="INPUT_DEC_RESTRICTEDACTIONDISPLAY" defaultValue="0" spinStep="1">
+ 0 = Hide the action (default)
+ 1 = Show the action disabled, with a tooltip naming the policy
+ 2 = Show the action enabled and explain on click which policy disables it</decimalTextBox>
+            </presentation>
+	<presentation id="INPUT_DEC_RESTRICTEDSETTINGDISPLAY">
+              <decimalTextBox refId="INPUT_DEC_RESTRICTEDSETTINGDISPLAY" defaultValue="0" spinStep="1">
+ 0 = Show the setting disabled with the enforced value, with a tooltip naming the policy (default)
+ 1 = Hide the setting
+ 2 = Show the setting disabled, with a banner on the settings page saying some settings are managed by a policy</decimalTextBox>
             </presentation>
 	<presentation id="INPUT_DEC_SESSIONEVENTSEXECUTION">
               <decimalTextBox refId="INPUT_DEC_SESSIONEVENTSEXECUTION" defaultValue="0" spinStep="1">
