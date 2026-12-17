@@ -1,6 +1,6 @@
 <?xml version="1.0" ?>
 <policyDefinitions revision="1.0" schemaVersion="1.0" xmlns="http://www.microsoft.com/GroupPolicy/PolicyDefinitions">
-  <!--microsoft_edge version: 161.0.4451.0-->
+  <!--microsoft_edge version: 161.0.4465.0-->
   <policyNamespaces>
     <target namespace="Microsoft.Policies.Edge" prefix="microsoft_edge"/>
     <using namespace="Microsoft.Policies.Windows" prefix="windows"/>
@@ -5129,13 +5129,6 @@
       <supportedOn ref="SUPPORTED_WIN7_V109"/>
       <elements>
         <list id="ClipboardBlockedForUrlsDesc" key="Software\Policies\Microsoft\Edge\ClipboardBlockedForUrls" valuePrefix=""/>
-      </elements>
-    </policy>
-    <policy class="Both" displayName="$(string.CloudManagementEnrollmentToken)" explainText="$(string.CloudManagementEnrollmentToken_Explain)" key="Software\Policies\Microsoft\Edge" name="CloudManagementEnrollmentToken" presentation="$(presentation.CloudManagementEnrollmentToken)">
-      <parentCategory ref="microsoft_edge"/>
-      <supportedOn ref="SUPPORTED_WIN7_V157"/>
-      <elements>
-        <text id="CloudManagementEnrollmentToken" maxLength="1000000" valueName="CloudManagementEnrollmentToken"/>
       </elements>
     </policy>
     <policy class="Both" displayName="$(string.CollectionsServicesAndExportsBlockList)" explainText="$(string.CollectionsServicesAndExportsBlockList_Explain)" key="Software\Policies\Microsoft\Edge" name="CollectionsServicesAndExportsBlockList" presentation="$(presentation.CollectionsServicesAndExportsBlockList)">
