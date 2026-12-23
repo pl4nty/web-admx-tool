@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<policyDefinitionResources revision="7.2" schemaVersion="1.0">
+<policyDefinitionResources revision="7.3" schemaVersion="1.0">
   <displayName>ZoomMeetings</displayName>
   <description>ZoomMeetings</description>
   <resources>
@@ -2528,9 +2528,57 @@ If this policy is disabled, the client will use its default behavior and this po
 If this policy is not set, client will use the default setting.</string>
       <string id="EnforceFipsForGovSignin_Policy">Enforce FIPS mode when switching to a Zoom for Government sign-in domain</string>
       <string id="EnforceFipsForGovSignin_Policy_Recommend">Enforce FIPS mode when switching to a Zoom for Government sign-in domain (Recommendation Setting)</string>
-      <string id="EnforceFipsForGovSignin_Explain">Default policy is disabled.
+      <string id="EnforceFipsForGovSignin_Explain">Default policy is enabled.
 If this policy is enabled, the client will switch from its default mode to FIPS mode when the user switches from a commercial sign-in domain to a Zoom for Government sign-in domain.
 If this policy is disabled, the client will use its default behavior and this policy will not enforce a switch to FIPS mode when the user switches to a Zoom for Government sign-in domain.
+If this policy is not set, client will use the default setting.</string>
+      <string id="DisableLowSpeakerVolumeReminder_Policy">Disable the low speaker volume reminder</string>
+      <string id="DisableLowSpeakerVolumeReminder_Policy_Recommend">Disable the low speaker volume reminder (Recommendation Setting)</string>
+      <string id="DisableLowSpeakerVolumeReminder_Explain">Default policy is disabled.
+If this policy is enabled, the client will not show the "Not hearing anything? Turn up volume" notification when the speaker output volume is set low.
+If this policy is disabled, the client will show the "Not hearing anything? Turn up volume" notification when the speaker output volume is set to 11% or lower.
+If this policy is not set, client will use the default setting.</string>
+      <string id="DisableMeetingSSOVanityURL_Policy">Disable the meeting SSO vanity URL sign-in</string>
+      <string id="DisableMeetingSSOVanityURL_Policy_Recommend">Disable the meeting SSO vanity URL sign-in (Recommendation Setting)</string>
+      <string id="DisableMeetingSSOVanityURL_Explain">Default policy is disabled.
+If this policy is enabled, the client will not use the SSO vanity URL returned for the meeting host to sign in when joining a meeting.
+If this policy is disabled, the client will use the SSO vanity URL returned for the meeting host to sign in when joining a meeting.
+If this policy is not set, client will use the default setting.</string>
+      <string id="DisablePQC_Policy">Disable post-quantum cryptography in TLS connections</string>
+      <string id="DisablePQC_Policy_Recommend">Disable post-quantum cryptography in TLS connections (Recommendation Setting)</string>
+      <string id="DisablePQC_Explain">Default policy is disabled.
+If this policy is enabled, the client will disable post-quantum cryptography (PQC) for TLS connections.
+If this policy is disabled, the client will not disable PQC through this policy and will use PQC as determined by the default client configuration.
+If this policy is not set, client will use the default setting.</string>
+      <string id="EnableDiagnosticAutoDetect_Policy">Enable automatic network path diagnostics for meeting failures</string>
+      <string id="EnableDiagnosticAutoDetect_Policy_Recommend">Enable automatic network path diagnostics for meeting failures (Recommendation Setting)</string>
+      <string id="EnableDiagnosticAutoDetect_Explain">Default policy is enabled.
+If this policy is enabled, when the client detects a user is about to fail to join a meeting, it will automatically run network path tracing and report the diagnostic data to Zoom.
+If this policy is disabled, the client will not automatically run network path tracing or report this diagnostic data.
+If this policy is not set, client will use the default setting.</string>
+      <string id="EnableShareRecordAfterConvert_Policy">Enable the local recording storage location selection after every meeting</string>
+      <string id="EnableShareRecordAfterConvert_Policy_Recommend">Enable the local recording storage location selection after every meeting (Recommendation Setting)</string>
+      <string id="EnableShareRecordAfterConvert_Explain">Default policy is disabled.
+If this policy is enabled, the client will ask the user to select a local storage location for Local recording storage after every meeting.
+If this policy is disabled, the client will use the default Local recording storage location behavior.
+If this policy is not set, client will use the default setting.</string>
+      <string id="ForceFixedVersionWebView2_Policy">Force the client to use the bundled fixed-version WebView2 runtime</string>
+      <string id="ForceFixedVersionWebView2_Policy_Recommend">Force the client to use the bundled fixed-version WebView2 runtime (Recommendation Setting)</string>
+      <string id="ForceFixedVersionWebView2_Explain">Default policy is disabled.
+If this policy is enabled, the client will use the bundled Fixed Version WebView2 runtime instead of the system-installed Microsoft Edge WebView2 runtime.
+If this policy is disabled, the client will use the system-installed Microsoft Edge WebView2 runtime.
+If this policy is not set, client will use the default setting.</string>
+      <string id="HideLoginSupportHelp_Policy">Hide the "Need help? Chat with us" option on the sign-in page</string>
+      <string id="HideLoginSupportHelp_Policy_Recommend">Hide the "Need help? Chat with us" option on the sign-in page (Recommendation Setting)</string>
+      <string id="HideLoginSupportHelp_Explain">Default policy is disabled.
+If this policy is enabled, the client will hide the "Need help? Chat with us" option on the sign-in page.
+If this policy is disabled, the client will show the "Need help? Chat with us" option on the sign-in page.
+If this policy is not set, client will use the default setting.</string>
+      <string id="MutePhoneWhenLockScreen_Policy">Mute Zoom Phone calls when the computer screen is locked</string>
+      <string id="MutePhoneWhenLockScreen_Policy_Recommend">Mute Zoom Phone calls when the computer screen is locked (Recommendation Setting)</string>
+      <string id="MutePhoneWhenLockScreen_Explain">Default policy is disabled.
+If this policy is enabled, the client will mute Zoom Phone calls when the Windows computer screen is locked, and restore the previous mute state after unlock.
+If this policy is disabled, the client will not mute Zoom Phone calls when the computer screen is locked.
 If this policy is not set, client will use the default setting.</string>
     </stringTable>
     <presentationTable>
@@ -2991,6 +3039,14 @@ If this policy is not set, client will use the default setting.</string>
       </presentation>
       <presentation id="EnforceFipsForGovMeeting_Policy" />
       <presentation id="EnforceFipsForGovSignin_Policy" />
+      <presentation id="DisableLowSpeakerVolumeReminder_Policy" />
+      <presentation id="DisableMeetingSSOVanityURL_Policy" />
+      <presentation id="DisablePQC_Policy" />
+      <presentation id="EnableDiagnosticAutoDetect_Policy" />
+      <presentation id="EnableShareRecordAfterConvert_Policy" />
+      <presentation id="ForceFixedVersionWebView2_Policy" />
+      <presentation id="HideLoginSupportHelp_Policy" />
+      <presentation id="MutePhoneWhenLockScreen_Policy" />
       <presentation id="EnableClientAutoUpdate_Policy_Recommend" />
       <presentation id="DisableCreatingDesktopShortcut_Policy_Recommend" />
       <presentation id="AutoStartAfterReboot_Policy_Recommend" />
@@ -3446,6 +3502,14 @@ If this policy is not set, client will use the default setting.</string>
       </presentation>
       <presentation id="EnforceFipsForGovMeeting_Policy_Recommend" />
       <presentation id="EnforceFipsForGovSignin_Policy_Recommend" />
+      <presentation id="DisableLowSpeakerVolumeReminder_Policy_Recommend" />
+      <presentation id="DisableMeetingSSOVanityURL_Policy_Recommend" />
+      <presentation id="DisablePQC_Policy_Recommend" />
+      <presentation id="EnableDiagnosticAutoDetect_Policy_Recommend" />
+      <presentation id="EnableShareRecordAfterConvert_Policy_Recommend" />
+      <presentation id="ForceFixedVersionWebView2_Policy_Recommend" />
+      <presentation id="HideLoginSupportHelp_Policy_Recommend" />
+      <presentation id="MutePhoneWhenLockScreen_Policy_Recommend" />
     </presentationTable>
   </resources>
 </policyDefinitionResources>

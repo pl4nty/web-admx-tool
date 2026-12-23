@@ -1,11 +1,11 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<policyDefinitions revision="7.2" schemaVersion="1.0">
+<policyDefinitions revision="7.3" schemaVersion="1.0">
   <policyNamespaces>
-    <target prefix="fullarmor" namespace="ZoomMeetings_HKLM_7_2" />
+    <target prefix="fullarmor" namespace="ZoomMeetings_HKLM_7_3" />
     <using prefix="windows" namespace="Microsoft.Policies.Windows" />
   </policyNamespaces>
   <supersededAdm fileName="ZoomMeetings_HKLM.adm" />
-  <resources minRequiredRevision="7.2" />
+  <resources minRequiredRevision="7.3" />
   <supportedOn>
     <definitions>
       <definition name="SUPPORTED_WINXPSP2" displayName="$(string.SUPPORTED_WINXPSP2)" />
@@ -952,6 +952,76 @@
       </elements>
     </policy>
     <policy name="EnforceFipsForGovSignin_Policy" class="Machine" displayName="$(string.EnforceFipsForGovSignin_Policy)" explainText="$(string.EnforceFipsForGovSignin_Explain)" presentation="$(presentation.EnforceFipsForGovSignin_Policy)" key="Software\Policies\Zoom\Zoom Meetings\General" valueName="EnforceFipsForGovSignin">
+      <parentCategory ref="zoomgeneral" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="DisableMeetingSSOVanityURL_Policy" class="Machine" displayName="$(string.DisableMeetingSSOVanityURL_Policy)" explainText="$(string.DisableMeetingSSOVanityURL_Explain)" presentation="$(presentation.DisableMeetingSSOVanityURL_Policy)" key="Software\Policies\Zoom\Zoom Meetings\General" valueName="DisableMeetingSSOVanityURL">
+      <parentCategory ref="zoomgeneral" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="DisablePQC_Policy" class="Machine" displayName="$(string.DisablePQC_Policy)" explainText="$(string.DisablePQC_Explain)" presentation="$(presentation.DisablePQC_Policy)" key="Software\Policies\Zoom\Zoom Meetings\General" valueName="DisablePQC">
+      <parentCategory ref="zoomgeneral" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="EnableDiagnosticAutoDetect_Policy" class="Machine" displayName="$(string.EnableDiagnosticAutoDetect_Policy)" explainText="$(string.EnableDiagnosticAutoDetect_Explain)" presentation="$(presentation.EnableDiagnosticAutoDetect_Policy)" key="Software\Policies\Zoom\Zoom Meetings\General" valueName="EnableDiagnosticAutoDetect">
+      <parentCategory ref="zoomgeneral" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="EnableShareRecordAfterConvert_Policy" class="Machine" displayName="$(string.EnableShareRecordAfterConvert_Policy)" explainText="$(string.EnableShareRecordAfterConvert_Explain)" presentation="$(presentation.EnableShareRecordAfterConvert_Policy)" key="Software\Policies\Zoom\Zoom Meetings\General" valueName="EnableShareRecordAfterConvert">
+      <parentCategory ref="zoomgeneral" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="ForceFixedVersionWebView2_Policy" class="Machine" displayName="$(string.ForceFixedVersionWebView2_Policy)" explainText="$(string.ForceFixedVersionWebView2_Explain)" presentation="$(presentation.ForceFixedVersionWebView2_Policy)" key="Software\Policies\Zoom\Zoom Meetings\General" valueName="ForceFixedVersionWebView2">
+      <parentCategory ref="zoomgeneral" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="HideLoginSupportHelp_Policy" class="Machine" displayName="$(string.HideLoginSupportHelp_Policy)" explainText="$(string.HideLoginSupportHelp_Explain)" presentation="$(presentation.HideLoginSupportHelp_Policy)" key="Software\Policies\Zoom\Zoom Meetings\General" valueName="HideLoginSupportHelp">
+      <parentCategory ref="zoomgeneral" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="MutePhoneWhenLockScreen_Policy" class="Machine" displayName="$(string.MutePhoneWhenLockScreen_Policy)" explainText="$(string.MutePhoneWhenLockScreen_Explain)" presentation="$(presentation.MutePhoneWhenLockScreen_Policy)" key="Software\Policies\Zoom\Zoom Meetings\General" valueName="MutePhoneWhenLockScreen">
       <parentCategory ref="zoomgeneral" />
       <supportedOn ref="SUPPORTED_WINXPSP2" />
       <enabledValue>
@@ -2665,6 +2735,16 @@
         <decimal value="0" />
       </disabledValue>
     </policy>
+    <policy name="DisableLowSpeakerVolumeReminder_Policy" class="Machine" displayName="$(string.DisableLowSpeakerVolumeReminder_Policy)" explainText="$(string.DisableLowSpeakerVolumeReminder_Explain)" presentation="$(presentation.DisableLowSpeakerVolumeReminder_Policy)" key="Software\Policies\Zoom\Zoom Meetings\Meetings" valueName="DisableLowSpeakerVolumeReminder">
+      <parentCategory ref="zoommeetings" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
     <policy name="EnableClientAutoUpdate_Policy_Recommend" class="Machine" displayName="$(string.EnableClientAutoUpdate_Policy_Recommend)" explainText="$(string.EnableClientAutoUpdate_Explain)" presentation="$(presentation.EnableClientAutoUpdate_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="EnableClientAutoUpdate">
       <parentCategory ref="zoomgeneral_recommend" />
       <supportedOn ref="SUPPORTED_WINXPSP2" />
@@ -3544,6 +3624,76 @@
       </elements>
     </policy>
     <policy name="EnforceFipsForGovSignin_Policy_Recommend" class="Machine" displayName="$(string.EnforceFipsForGovSignin_Policy_Recommend)" explainText="$(string.EnforceFipsForGovSignin_Explain)" presentation="$(presentation.EnforceFipsForGovSignin_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="EnforceFipsForGovSignin">
+      <parentCategory ref="zoomgeneral_recommend" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="DisableMeetingSSOVanityURL_Policy_Recommend" class="Machine" displayName="$(string.DisableMeetingSSOVanityURL_Policy_Recommend)" explainText="$(string.DisableMeetingSSOVanityURL_Explain)" presentation="$(presentation.DisableMeetingSSOVanityURL_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="DisableMeetingSSOVanityURL">
+      <parentCategory ref="zoomgeneral_recommend" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="DisablePQC_Policy_Recommend" class="Machine" displayName="$(string.DisablePQC_Policy_Recommend)" explainText="$(string.DisablePQC_Explain)" presentation="$(presentation.DisablePQC_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="DisablePQC">
+      <parentCategory ref="zoomgeneral_recommend" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="EnableDiagnosticAutoDetect_Policy_Recommend" class="Machine" displayName="$(string.EnableDiagnosticAutoDetect_Policy_Recommend)" explainText="$(string.EnableDiagnosticAutoDetect_Explain)" presentation="$(presentation.EnableDiagnosticAutoDetect_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="EnableDiagnosticAutoDetect">
+      <parentCategory ref="zoomgeneral_recommend" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="EnableShareRecordAfterConvert_Policy_Recommend" class="Machine" displayName="$(string.EnableShareRecordAfterConvert_Policy_Recommend)" explainText="$(string.EnableShareRecordAfterConvert_Explain)" presentation="$(presentation.EnableShareRecordAfterConvert_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="EnableShareRecordAfterConvert">
+      <parentCategory ref="zoomgeneral_recommend" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="ForceFixedVersionWebView2_Policy_Recommend" class="Machine" displayName="$(string.ForceFixedVersionWebView2_Policy_Recommend)" explainText="$(string.ForceFixedVersionWebView2_Explain)" presentation="$(presentation.ForceFixedVersionWebView2_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="ForceFixedVersionWebView2">
+      <parentCategory ref="zoomgeneral_recommend" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="HideLoginSupportHelp_Policy_Recommend" class="Machine" displayName="$(string.HideLoginSupportHelp_Policy_Recommend)" explainText="$(string.HideLoginSupportHelp_Explain)" presentation="$(presentation.HideLoginSupportHelp_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="HideLoginSupportHelp">
+      <parentCategory ref="zoomgeneral_recommend" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="MutePhoneWhenLockScreen_Policy_Recommend" class="Machine" displayName="$(string.MutePhoneWhenLockScreen_Policy_Recommend)" explainText="$(string.MutePhoneWhenLockScreen_Explain)" presentation="$(presentation.MutePhoneWhenLockScreen_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\General" valueName="MutePhoneWhenLockScreen">
       <parentCategory ref="zoomgeneral_recommend" />
       <supportedOn ref="SUPPORTED_WINXPSP2" />
       <enabledValue>
@@ -5238,6 +5388,16 @@
       </elements>
     </policy>
     <policy name="EnforceFipsForGovMeeting_Policy_Recommend" class="Machine" displayName="$(string.EnforceFipsForGovMeeting_Policy_Recommend)" explainText="$(string.EnforceFipsForGovMeeting_Explain)" presentation="$(presentation.EnforceFipsForGovMeeting_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\Meetings" valueName="EnforceFipsForGovMeeting">
+      <parentCategory ref="zoommeetings_recommend" />
+      <supportedOn ref="SUPPORTED_WINXPSP2" />
+      <enabledValue>
+        <decimal value="1" />
+      </enabledValue>
+      <disabledValue>
+        <decimal value="0" />
+      </disabledValue>
+    </policy>
+    <policy name="DisableLowSpeakerVolumeReminder_Policy_Recommend" class="Machine" displayName="$(string.DisableLowSpeakerVolumeReminder_Policy_Recommend)" explainText="$(string.DisableLowSpeakerVolumeReminder_Explain)" presentation="$(presentation.DisableLowSpeakerVolumeReminder_Policy_Recommend)" key="Software\Policies\Zoom\Zoom Meetings\Recommended\Meetings" valueName="DisableLowSpeakerVolumeReminder">
       <parentCategory ref="zoommeetings_recommend" />
       <supportedOn ref="SUPPORTED_WINXPSP2" />
       <enabledValue>
